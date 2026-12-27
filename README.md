@@ -96,9 +96,6 @@ You can also read and edit your notes, open any day from the calendar, search ev
 
 **3. Ask.** Tell the connected AI: *"Start a project called New Store in NOMOS."* That's it: from here on, it records and consults on its own.
 
-> [!NOTE]
-> Version 1.3.0 has its interface in Portuguese. The English interface shown in these images arrives in the next version, and NOMOS updates itself.
-
 > [!IMPORTANT]
 > Windows may show "Windows protected your PC", because the installer isn't digitally signed yet. Click **More info**, then **Run anyway**. Keep your password safe: it can't be recovered.
 
