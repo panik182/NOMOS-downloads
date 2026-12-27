@@ -1,7 +1,7 @@
 <p align="center"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
 <p align="center">
-  <a href="media/nomos-en.mp4"><img src="media/cover-en.webp" width="100%" alt="Three isolated neurons, Claude, Codex and OpenCode, light up and connect when NOMOS ignites between them. Closing line: Many minds. One memory."></a>
+  <a href="https://cdn.jsdelivr.net/gh/panik182/NOMOS-downloads@main/media/nomos-en.mp4"><img src="media/cover-en.webp" width="100%" alt="Three isolated neurons, Claude, Codex and OpenCode, light up and connect when NOMOS ignites between them. Closing line: Many minds. One memory."></a>
 </p>
 
 <h1 align="center">Many minds. One memory.</h1>
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/panik182/NOMOS-downloads/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-D6A64E?style=for-the-badge" alt="Download for Windows" height="40"></a>
+  <a href="https://github.com/panik182/NOMOS-downloads/releases/latest"><img src="media/en/download.svg" alt="Download for Windows" height="48"></a>
   &nbsp;
-  <a href="media/nomos-en.mp4"><img src="https://img.shields.io/badge/Watch_with_sound-2A2217?style=for-the-badge" alt="Watch the video with sound" height="40"></a>
+  <a href="https://cdn.jsdelivr.net/gh/panik182/NOMOS-downloads@main/media/nomos-en.mp4"><img src="media/en/watch.svg" alt="Watch the video with sound" height="48"></a>
 </p>
 
 <p align="center"><sub>Windows 10 and 11 · 115 MB · Your files stay on your computer</sub></p>
@@ -166,7 +166,7 @@ No. This repository holds only the installers and this page.
 <p align="center">
   <img src="media/logo.png" width="72" alt=""><br>
   <b>Stop repeating yourself.</b><br><br>
-  <a href="https://github.com/panik182/NOMOS-downloads/releases/latest"><img src="https://img.shields.io/badge/Download_NOMOS-D6A64E?style=for-the-badge" alt="Download NOMOS" height="36"></a>
+  <a href="https://github.com/panik182/NOMOS-downloads/releases/latest"><img src="media/en/get.svg" alt="Download NOMOS" height="48"></a>
 </p>
 
 <p align="center"><sub>Made by <a href="https://almafuture.pages.dev/nomos">Alma Future</a></sub></p>
