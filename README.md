@@ -1,7 +1,7 @@
 <p align="center"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/panik182/NOMOS-downloads@main/media/nomos-en.mp4"><img src="media/cover-en.webp" width="100%" alt="Three isolated neurons, Claude, Codex and OpenCode, light up and connect when NOMOS ignites between them. Closing line: Many minds. One memory."></a>
+  <a href="https://cdn.jsdelivr.net/gh/panik182/NOMOS-downloads@main/media/nomos-video-en.mp4"><img src="media/cover-en.webp" width="100%" alt="Three isolated neurons, Claude, Codex and OpenCode, light up and connect when NOMOS ignites between them. Closing line: Many minds. One memory."></a>
 </p>
 
 <h1 align="center">Many minds. One memory.</h1>
@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/panik182/NOMOS-downloads/releases/latest"><img src="media/en/download.svg" alt="Download for Windows" height="48"></a>
   &nbsp;
-  <a href="https://cdn.jsdelivr.net/gh/panik182/NOMOS-downloads@main/media/nomos-en.mp4"><img src="media/en/watch.svg" alt="Watch the video with sound" height="48"></a>
+  <a href="https://cdn.jsdelivr.net/gh/panik182/NOMOS-downloads@main/media/nomos-video-en.mp4"><img src="media/en/watch.svg" alt="Watch the video with sound" height="48"></a>
 </p>
 
 <p align="center"><sub>Windows 10 and 11 · 115 MB · Your files stay on your computer</sub></p>
